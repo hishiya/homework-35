@@ -1,0 +1,1 @@
+{"version":3,"file":"main.css","mappings":";;;AAAA;EACE;EACA;AACF,C;;;;ACDA;EACE;AADF","sources":["webpack://homework-35/./src/style.scss","webpack://homework-35/./src/app.less"],"sourcesContent":["body {\n  background-color: #f0f0f0;\n  color: #333;\n}\n","@primary: #007acc;\n\nh1 {\n  color: @primary;\n}\n"],"names":[],"sourceRoot":""}
